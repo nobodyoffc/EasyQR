@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">一直扫</string>
-    <string name="scan_notification">点击扫描按钮开始扫描二维码。</string>
+    <string name="scan_notification">点击此处扫描二维码</string>
     <string name="make">生成</string>
     <string name="clear">清除</string>
     <string name="copy">复制</string>

@@ -146,6 +146,11 @@ public class MainActivity extends AppCompatActivity {
         clearButton.setOnClickListener(v -> qrContentEditText.setText(""));
         copyButton.setOnClickListener(v -> copyToClipboard());
         galleryButton.setOnClickListener(v -> openGallery());
+        // Tapping the camera area starts scanning; it never stops a running scan
+        // (the Scan button still toggles).
+        findViewById(R.id.scanAreaContainer).setOnClickListener(v -> {
+            if (!isScanningEnabled) toggleScanning();
+        });
 
         qrContentEditText.addTextChangedListener(new TextWatcher() {
             @Override
