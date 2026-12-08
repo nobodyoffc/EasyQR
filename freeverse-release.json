@@ -1,0 +1,15 @@
+{
+  "github": "nobodyoffc/EasyQR",
+  "protocolDirs": [],
+  "codes": [
+    { "name": "EasyQR", "path": ".", "langs": ["Java"],
+      "desc": "Android QR code scanner and generator: CameraX + ZXing scanning, gallery import, and multi-page QR generation for long text.",
+      "protocols": [] }
+  ],
+  "apps": [
+    { "stdName": "EasyQR", "asset": "easy-qr-*.apk", "local": "app/build/outputs/apk/release/app-release.apk", "os": "android", "types": ["tool"],
+      "desc": "Offline QR code scanner and generator. Scan with the camera or from a gallery image; long text is split into several QR codes.",
+      "localNames": { "en": "EasyQR", "zh": "一直扫" },
+      "codes": ["EasyQR"], "protocols": [] }
+  ]
+}
