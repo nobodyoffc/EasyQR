@@ -2,7 +2,7 @@
   "github": "nobodyoffc/EasyQR",
   "protocolDirs": [],
   "codes": [
-    { "name": "EasyQR", "path": ".", "langs": ["Java"],
+    { "name": "EasyQR for Android", "asset": "EasyQR-v*.zip", "path": ".", "langs": ["Java"],
       "desc": "Android QR code scanner and generator: CameraX + ZXing scanning, gallery import, and multi-page QR generation for long text.",
       "protocols": [] }
   ],
